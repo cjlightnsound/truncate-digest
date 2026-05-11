@@ -1,0 +1,10 @@
+plugins:
+  truncated_digest_enabled:
+    default: true
+    client: false
+
+  digest_post_truncation_length:
+    default: 300
+    min: 25
+    max: 2000
+    client: false
